@@ -1,0 +1,1 @@
+import{Vt as e}from"./index-b3UrbBRE.js";var t=class extends e{async show(e){}async hide(e){}};export{t as SplashScreenWeb};
