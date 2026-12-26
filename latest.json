@@ -1,0 +1,51 @@
+{
+  "version": "1.1.4",
+  "page": "https://uncode1.github.io/estate-manager-releases/",
+  "versionCode": 10104,
+  "android": {
+    "apk": "https://uncode1.github.io/estate-manager-releases/releases/1.1.4/estate-manager-1.1.4-android.apk",
+    "aab": "https://uncode1.github.io/estate-manager-releases/releases/1.1.4/estate-manager-1.1.4-android.aab",
+    "versionCode": 10104
+  },
+  "ios": {
+    "ipa": "https://uncode1.github.io/estate-manager-releases/releases/1.1.4/estate-manager-1.1.4-ios-unsigned.ipa"
+  },
+  "releases": [
+    {
+      "version": "1.1.4",
+      "versionCode": 10104,
+      "android": {
+        "apk": "https://uncode1.github.io/estate-manager-releases/releases/1.1.4/estate-manager-1.1.4-android.apk",
+        "aab": "https://uncode1.github.io/estate-manager-releases/releases/1.1.4/estate-manager-1.1.4-android.aab",
+        "versionCode": 10104
+      },
+      "ios": {
+        "ipa": "https://uncode1.github.io/estate-manager-releases/releases/1.1.4/estate-manager-1.1.4-ios-unsigned.ipa"
+      }
+    },
+    {
+      "version": "1.1.3",
+      "versionCode": 10103,
+      "android": {
+        "apk": "https://uncode1.github.io/estate-manager-releases/releases/1.1.3/estate-manager-1.1.3-android.apk",
+        "aab": "https://uncode1.github.io/estate-manager-releases/releases/1.1.3/estate-manager-1.1.3-android.aab",
+        "versionCode": 10103
+      },
+      "ios": {
+        "ipa": "https://uncode1.github.io/estate-manager-releases/releases/1.1.3/estate-manager-1.1.3-ios-unsigned.ipa"
+      }
+    },
+    {
+      "version": "1.1.0",
+      "versionCode": 10100,
+      "android": {
+        "apk": "https://uncode1.github.io/estate-manager-releases/releases/1.1.0/estate-manager-1.1.0-android.apk",
+        "aab": "https://uncode1.github.io/estate-manager-releases/releases/1.1.0/estate-manager-1.1.0-android.aab",
+        "versionCode": 10100
+      },
+      "ios": {
+        "ipa": "https://uncode1.github.io/estate-manager-releases/releases/1.1.0/estate-manager-1.1.0-ios-unsigned.ipa"
+      }
+    }
+  ]
+}
