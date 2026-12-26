@@ -6,32 +6,47 @@
 <title>Estate Manager — App Releases</title>
 <style>
   body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; background: #f8fafc; color: #1e293b; }
-  main { max-width: 640px; margin: 0 auto; padding: 40px 20px; }
+main { max-width: 640px; margin: 0 auto; padding: 40px 20px; }
   h1 { font-size: 24px; margin: 0 0 8px; }
   p { color: #64748b; margin: 0 0 24px; }
   .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 20px; margin-bottom: 16px; }
   h2 { font-size: 18px; margin: 0 0 12px; }
-  a.btn { display: inline-block; margin: 6px 8px 6px 0; padding: 12px 18px; border-radius: 10px; background: #ea580c; color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; }
+a.btn { display: inline-block; margin: 6px 8px 6px 0; padding: 12px 18px; border-radius: 10px; background: #ea580c; color: #fff; text-decoration: none; font-weight: 600; font-size: 14px; }
   a.btn.alt { background: #1e293b; }
   small { display: block; color: #94a3b8; margin-top: 10px; font-size: 12px; }
 </style>
 </head>
 <body>
 <main>
-  <h1>Estate Manager — App Releases</h1>
+<h1>Estate Manager — App Releases</h1>
   <p>Download the latest mobile app builds.</p>
+
+  <div class="card">
+    <h2>Version 1.1.3 — Android</h2>
+    <a class="btn" href="releases/1.1.3/estate-manager-1.1.3-android.apk">Download APK</a>
+    <a class="btn alt" href="releases/1.1.3/estate-manager-1.1.3-android.aab">Download AAB (Play Store)</a>
+<small>Release build, signed with the estate release key. Version code 10103.</small>
+  </div>
+
+  <div class="card">
+    <h2>Version 1.1.3 — iOS</h2>
+    <a class="btn alt" href="releases/1.1.3/estate-manager-1.1.3-ios-unsigned.ipa">Download IPA (unsigned)</a>
+    <small>This IPA is not signed. It will not install on a phone.
+Sign it in Xcode with an Apple Developer team, or upload a signed build to App Store Connect.</small>
+  </div>
 
   <div class="card">
     <h2>Version 1.1.0 — Android</h2>
     <a class="btn" href="releases/1.1.0/estate-manager-1.1.0-android.apk">Download APK</a>
     <a class="btn alt" href="releases/1.1.0/estate-manager-1.1.0-android.aab">Download AAB (Play Store)</a>
-    <small>Release build, signed with the estate release key. Version code 10100.</small>
+<small>Release build, signed with the estate release key. Version code 10100.</small>
   </div>
 
   <div class="card">
     <h2>Version 1.1.0 — iOS</h2>
     <a class="btn alt" href="releases/1.1.0/estate-manager-1.1.0-ios-unsigned.ipa">Download IPA (unsigned)</a>
-    <small>This IPA is not signed. It will not install on a phone. Sign it in Xcode with an Apple Developer team, or upload a signed build to App Store Connect.</small>
+    <small>This IPA is not signed. It will not install on a phone.
+Sign it in Xcode with an Apple Developer team, or upload a signed build to App Store Connect.</small>
   </div>
 </main>
 </body>
