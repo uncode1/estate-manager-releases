@@ -1,16 +1,28 @@
 {
-  "version": "1.1.6",
+  "version": "1.1.9",
   "page": "https://uncode1.github.io/estate-manager-releases/",
-  "versionCode": 10106,
+  "versionCode": 10109,
   "android": {
-    "apk": "https://uncode1.github.io/estate-manager-releases/releases/1.1.6/estate-manager-1.1.6-android.apk",
-    "aab": "https://uncode1.github.io/estate-manager-releases/releases/1.1.6/estate-manager-1.1.6-android.aab",
-    "versionCode": 10106
+    "apk": "https://uncode1.github.io/estate-manager-releases/releases/1.1.9/estate-manager-1.1.9-android.apk",
+    "aab": "https://uncode1.github.io/estate-manager-releases/releases/1.1.9/estate-manager-1.1.9-android.aab",
+    "versionCode": 10109
   },
   "ios": {
-    "ipa": "https://uncode1.github.io/estate-manager-releases/releases/1.1.6/estate-manager-1.1.6-ios-unsigned.ipa"
+    "ipa": "https://uncode1.github.io/estate-manager-releases/releases/1.1.9/estate-manager-1.1.9-ios-unsigned.ipa"
   },
   "releases": [
+    {
+      "version": "1.1.9",
+      "versionCode": 10109,
+      "android": {
+        "apk": "https://uncode1.github.io/estate-manager-releases/releases/1.1.9/estate-manager-1.1.9-android.apk",
+        "aab": "https://uncode1.github.io/estate-manager-releases/releases/1.1.9/estate-manager-1.1.9-android.aab",
+        "versionCode": 10109
+      },
+      "ios": {
+        "ipa": "https://uncode1.github.io/estate-manager-releases/releases/1.1.9/estate-manager-1.1.9-ios-unsigned.ipa"
+      }
+    },
     {
       "version": "1.1.6",
       "versionCode": 10106,
